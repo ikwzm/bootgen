@@ -1,0 +1,58 @@
+xilinx-bootgen (2025.2-1) unstable; urgency=low
+
+  * base from https://github.com/Xilinx/bootgen xlnx_rel_v2025.2
+
+ -- ikwzm <ichiro_k@ca2.so-net.ne.jp>  Fri, 6 Mar 2026 07:40:00 +0900
+
+xilinx-bootgen (2023.2-1) unstable; urgency=low
+
+  * base from https://github.com/Xilinx/bootgen v2023.2
+
+ -- ikwzm <ichiro_k@ca2.so-net.ne.jp>  Fri, 6 Mar 2026 06:20:00 +0900
+
+bootgen (2021.1-1) unstable; urgency=low
+
+  * 2021.1 Updates
+  * Warning when user a generates an encryption seed using bootgen.
+    AR# 76171
+  * Fix for "Bootgen failing to replace the old authentication
+    key files with new authentication key files generated
+    using the ‘-generate_keys’ option"
+    AR# 76125
+  * 2020.3 Updates:
+        Release Updates - BugFixes/Enhancements
+  * Support for Obfuscated Key generation
+  * 2020.2 Updates : Bug Fixes
+  * 2020.2 Updates:
+    1. Release Updates - bug Fixes/Enhancements
+    2. Initial version for Versal Secure Image Support
+  * Remove M4 license from LICENSE file, as Bootgen doesn't use
+    M4 sources or library directly
+  * Fix typo in previous commit
+  * clarify supported build and usage configurations in OVERVIEW section
+  * 2020.1 Updates:
+    1. Fix: Spk Signature, Efuse PPK Hash file
+            generation through command line.
+    2. Fix: Discrepencies between KDF generated key/iv
+            pairs and actual usage in encryption.
+  * 2020.1 Updates:
+    1. Zynq/ZynqMp release updates - bug Fixes/enhancements
+    2. Initial version for Versal (non-secure only) support
+  * Fix : Support for ppk hash generation with ppkfile alone
+  * Fix: Offset issue in xip mode
+  * Remove M4 license from LICENSE file, as Bootgen doesn't use M4 sources or
+    library directly
+  * 2019.2 updates:
+    1. Support for aarch32 and big endian for binary partitions.
+    2. Fix: 64-bit value parsing issue in BIF for windows.
+    3. Fix: Coverity issues
+  * Removed -Werror flag
+
+ -- ikwzm <ichiro_k@ca2.so-net.ne.jp>  Wed, 10 Aug 2022 10:20:00 +0900
+
+bootgen (2019.2-1) unstable; urgency=low
+
+  * base from git://github.com/Xilinx/bootgen
+
+ -- ikwzm <ichiro_k@ca2.so-net.ne.jp>  Thu, 16 Jan 2020 17:00:00 +0900
+
