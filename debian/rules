@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+DH_VERBOSE=1
+
+override_dh_auto_install:
+	dh_auto_install --destdir=debian/tmp
+	install -d      debian/tmp/usr/bin
+	install bootgen debian/tmp/usr/bin
+
+override_dh_auto_build:
+	make execs
+
+%:
+	dh $@
